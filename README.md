@@ -6,7 +6,7 @@ An end-to-end HR Analytics project that analyzes employee attrition using **SQL 
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](HR Analytics Dashboard.jpg)
+![HR Analytics Dashboard](HR_Analytics_Dashboard.jpg)
 
 ---
 
